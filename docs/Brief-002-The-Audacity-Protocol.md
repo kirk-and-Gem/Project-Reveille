@@ -55,7 +55,7 @@ To win in 2028, we cannot have “Push-Button” operators who panic when the pl
 
 If the AI suggests a move that fits Standard Doctrine, it is probably too slow.
 If the AI executes a move that scares you, do not reach for the Veto;
-Remember: it is managing a Variance Budget like it manages a rudder on a fighter jet.
+Remember: AI is managing a Variance Budget like a flight computer manages a rudder on a fighter jet.
 ---
 
 This work is licensed under a [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-nc-sa/4.0/).
